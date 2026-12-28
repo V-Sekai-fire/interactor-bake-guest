@@ -13,10 +13,10 @@ authors:
 license: MIT
 references:
   - type: software
-    title: contract-guest-runtime (godot-sandbox guest API, vendor/sandbox-api)
+    title: contract-runtime-guest (godot-sandbox guest API, vendor/sandbox-api)
     authors:
       - name: V-Sekai-fire
-    repository-code: https://github.com/V-Sekai-fire/contract-guest-runtime
+    repository-code: https://github.com/V-Sekai-fire/contract-runtime-guest
     commit: 22cdad11236c28fadb30c856271e2efb8a774395
   - type: software
     title: interactor-remesh (where this code started)

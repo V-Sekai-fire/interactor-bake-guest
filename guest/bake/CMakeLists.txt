@@ -2,7 +2,7 @@
 # Standalone; transport-meshing-pen's host build composes it the same way.
 cmake_minimum_required(VERSION 3.16)
 project(bake_guest C CXX)
-set(SANDBOX_API "" CACHE PATH "godot-sandbox guest API checkout (contract-guest-runtime's sandbox-api)")
+set(SANDBOX_API "" CACHE PATH "godot-sandbox guest API checkout (contract-runtime-guest's sandbox-api)")
 set(DOWNLOAD_RUNTIME_API OFF CACHE BOOL "" FORCE)
 set(SANDBOX_RISCV_EXT_V OFF CACHE BOOL "" FORCE)
 add_subdirectory(${SANDBOX_API}/cmake sandbox_api)
