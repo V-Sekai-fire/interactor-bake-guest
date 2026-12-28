@@ -9,6 +9,12 @@ Alpha culling and texture atlases for avatar meshes as a `godot-sandbox` guest, 
 ## Build and run
 
 ```sh
+tools/build.sh --precision double --out build
+```
+
+This writes one ELF for the precision, single or double, with a list of the commits it was built against and the licences of what is linked into it. It finds `contract-runtime-guest` and `repository-riscv64-sysroot` through `GUEST_RUNTIME_ROOT` and `RISCV64_SYSROOT`, or under `WEFT_ROOT`, the goal manifest's workspace.
+
+```sh
 tests/bake/build.sh
 ```
 
@@ -16,7 +22,7 @@ It builds the guest and, given a sandbox host, runs each gate against a clean in
 
 ## Status
 
-The gates are run by hand with `tests/bake/build.sh`, which needs a sandbox host.
+The `guest` workflow builds both precisions and releases them from `main`. The gates are run by hand with `tests/bake/build.sh`, which needs a sandbox host.
 
 ## Licence
 
